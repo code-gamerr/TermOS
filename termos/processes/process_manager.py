@@ -5,9 +5,9 @@ from __future__ import annotations
 from collections import deque
 from typing import TYPE_CHECKING
 
-from core.errors import NotFoundError, OutOfMemoryError, ProcessError
-from processes.process import Process, ProcessState
-from processes.scheduler import Scheduler
+from termos.core.errors import NotFoundError, OutOfMemoryError, ProcessError
+from termos.processes.process import Process, ProcessState
+from termos.processes.scheduler import Scheduler
 
 if TYPE_CHECKING:
     from memory.memory_manager import MemoryManager

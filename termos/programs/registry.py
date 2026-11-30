@@ -2,15 +2,15 @@
 
 from __future__ import annotations
 
-from core.errors import NotFoundError
-from programs.calculator import CalculatorProgram
-from programs.editor import EditorProgram
-from programs.fortune import FortuneProgram
-from programs.hello import HelloProgram
-from programs.neofetch import NeofetchProgram
-from programs.program import Program
-from programs.sysinfo import SysInfoProgram
-from programs.uptime import UptimeProgram
+from termos.core.errors import NotFoundError
+from termos.programs.calculator import CalculatorProgram
+from termos.programs.editor import EditorProgram
+from termos.programs.fortune import FortuneProgram
+from termos.programs.hello import HelloProgram
+from termos.programs.neofetch import NeofetchProgram
+from termos.programs.program import Program
+from termos.programs.sysinfo import SysInfoProgram
+from termos.programs.uptime import UptimeProgram
 
 
 class ProgramRegistry:

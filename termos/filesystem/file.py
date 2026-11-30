@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from filesystem.node import Node
-from permissions.permissions import DEFAULT_FILE_MODE
+from termos.filesystem.node import Node
+from termos.permissions.permissions import DEFAULT_FILE_MODE
 
 
 class File(Node):

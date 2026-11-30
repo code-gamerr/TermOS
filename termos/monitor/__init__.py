@@ -1,5 +1,5 @@
 """TERMOS system monitor."""
 
-from monitor.monitor import Monitor
+from termos.monitor.monitor import Monitor
 
 __all__ = ["Monitor"]

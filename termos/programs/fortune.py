@@ -6,7 +6,7 @@ import hashlib
 import time
 from typing import TYPE_CHECKING
 
-from programs.program import Program
+from termos.programs.program import Program
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel
@@ -33,6 +33,6 @@ class FortuneProgram(Program):
 
     def run(self, kernel: Kernel, shell: Shell, args: list[str]) -> int:
         seed = f"{time.time_ns()}:{kernel.uptime}:{len(kernel.logger.entries)}"
-        index = int(hashlib.md5(seed.encode()).hexdigest(), 16) % len(_FORTUNES)
+        index = int(hashlib.md5(seed.encode(), usedforsecurity=False).hexdigest(), 16) % len(_FORTUNES)
         print(_FORTUNES[index])
         return 0

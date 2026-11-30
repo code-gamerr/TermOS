@@ -1,5 +1,5 @@
 """TERMOS simulated memory manager."""
 
-from memory.memory_manager import MemoryManager
+from termos.memory.memory_manager import MemoryManager
 
 __all__ = ["MemoryManager"]

@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from core.errors import AlreadyExistsError, NotFoundError
-from filesystem.node import Node
-from permissions.permissions import DEFAULT_DIR_MODE
+from termos.core.errors import AlreadyExistsError, NotFoundError
+from termos.filesystem.node import Node
+from termos.permissions.permissions import DEFAULT_DIR_MODE
 
 
 class Directory(Node):

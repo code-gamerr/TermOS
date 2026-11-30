@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from programs.program import Program
+from termos.programs.program import Program
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel

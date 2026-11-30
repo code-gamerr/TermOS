@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from core.errors import NotFoundError
+from termos.core.errors import NotFoundError
 
 _MAN: dict[str, str] = {
     "ls": """LS(1)

@@ -6,9 +6,9 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from kernel.kernel import Kernel
-from network.network_manager import NetworkManager
-from shell.shell import Shell
+from termos.kernel.kernel import Kernel
+from termos.network.network_manager import NetworkManager
+from termos.shell.shell import Shell
 
 
 class NetworkManagerTest(unittest.TestCase):

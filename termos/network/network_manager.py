@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import hashlib
 
-from core.errors import NetworkError
-from network.connection import Connection
-from network.interface import Interface
-from network.packet import Packet
+from termos.core.errors import NetworkError
+from termos.network.connection import Connection
+from termos.network.interface import Interface
+from termos.network.packet import Packet
 
 
 class NetworkManager:
@@ -59,7 +59,7 @@ class NetworkManager:
             reply = Packet(host, iface.ip, "ICMP", size=64)
             self.packets.append(reply)
             self.rx += 1
-            latency = 8 + (int(hashlib.md5(f"{host}:{index}".encode()).hexdigest(), 16) % 10)
+            latency = 8 + (int(hashlib.md5(f"{host}:{index}".encode(), usedforsecurity=False).hexdigest(), 16) % 10)
             lines.append("64 bytes")
             lines.append(f"latency={latency}ms")
         return lines

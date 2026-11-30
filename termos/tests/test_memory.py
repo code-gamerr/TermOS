@@ -6,10 +6,10 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from core.errors import OutOfMemoryError
-from kernel.kernel import Kernel
-from memory.memory_manager import MemoryManager
-from shell.shell import Shell
+from termos.core.errors import OutOfMemoryError
+from termos.kernel.kernel import Kernel
+from termos.memory.memory_manager import MemoryManager
+from termos.shell.shell import Shell
 
 
 class MemoryManagerTest(unittest.TestCase):

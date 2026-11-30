@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import time
 
-from permissions.permissions import DEFAULT_DIR_MODE, DEFAULT_FILE_MODE, Permissions
+from termos.permissions.permissions import DEFAULT_DIR_MODE, DEFAULT_FILE_MODE, Permissions
 
 
 class Node:

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from filesystem.directory import Directory
+from termos.filesystem.directory import Directory
 
 if TYPE_CHECKING:
     from shell.shell import Shell

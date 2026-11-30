@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from core.constants import HOME_PATH, ROOT_DIRECTORIES
-from core.errors import (
+from termos.core.constants import HOME_PATH, ROOT_DIRECTORIES
+from termos.core.errors import (
     AlreadyExistsError,
     DirectoryNotEmptyError,
     FileSystemError,
@@ -13,10 +13,10 @@ from core.errors import (
     NotAFileError,
     NotFoundError,
 )
-from filesystem.directory import Directory
-from filesystem.file import File
-from filesystem.node import Node
-from permissions.permissions import DEFAULT_DIR_MODE, DEFAULT_FILE_MODE, Permissions
+from termos.filesystem.directory import Directory
+from termos.filesystem.file import File
+from termos.filesystem.node import Node
+from termos.permissions.permissions import DEFAULT_DIR_MODE, DEFAULT_FILE_MODE, Permissions
 
 if TYPE_CHECKING:
     from users.user import User

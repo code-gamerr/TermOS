@@ -6,10 +6,10 @@ import argparse
 import sys
 import time
 
-from core import colors
-from core.constants import OS_NAME
-from kernel.kernel import Kernel
-from shell.shell import Shell
+from termos.core import colors
+from termos.core.constants import OS_NAME
+from termos.kernel.kernel import Kernel
+from termos.shell.shell import Shell
 
 
 def display_boot(kernel: Kernel) -> None:

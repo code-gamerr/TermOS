@@ -6,9 +6,9 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from kernel.kernel import Kernel
-from programs.calculator import safe_eval
-from shell.shell import Shell
+from termos.kernel.kernel import Kernel
+from termos.programs.calculator import safe_eval
+from termos.shell.shell import Shell
 
 
 class CalculatorTest(unittest.TestCase):

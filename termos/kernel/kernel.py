@@ -5,18 +5,18 @@ from __future__ import annotations
 import time
 from typing import TYPE_CHECKING, Any
 
-from core.config import ConfigManager
-from core.constants import COMPONENT_NAMES, HOSTNAME, OS_NAME, OS_VERSION
-from core.errors import NotFoundError, OutOfMemoryError, ProgramError, TermOSError
-from filesystem.filesystem import FileSystem
-from kernel.logger import KernelLogger
-from memory.memory_manager import MemoryManager
-from monitor.monitor import Monitor
-from network.network_manager import NetworkManager
-from processes.process import ProcessState
-from processes.process_manager import ProcessManager
-from programs.registry import ProgramRegistry
-from users.user_manager import UserManager
+from termos.core.config import ConfigManager
+from termos.core.constants import COMPONENT_NAMES, HOSTNAME, OS_NAME, OS_VERSION
+from termos.core.errors import NotFoundError, OutOfMemoryError, ProgramError, TermOSError
+from termos.filesystem.filesystem import FileSystem
+from termos.kernel.logger import KernelLogger
+from termos.memory.memory_manager import MemoryManager
+from termos.monitor.monitor import Monitor
+from termos.network.network_manager import NetworkManager
+from termos.processes.process import ProcessState
+from termos.processes.process_manager import ProcessManager
+from termos.programs.registry import ProgramRegistry
+from termos.users.user_manager import UserManager
 
 if TYPE_CHECKING:
     from shell.shell import Shell

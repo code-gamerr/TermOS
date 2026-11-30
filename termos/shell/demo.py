@@ -5,8 +5,8 @@ from __future__ import annotations
 import time
 from typing import TYPE_CHECKING
 
-from core import colors
-from processes.process import ProcessState
+from termos.core import colors
+from termos.processes.process import ProcessState
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel

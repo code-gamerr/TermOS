@@ -1,0 +1,144 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  test:
+    name: Test on Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      
+      - name: Run tests
+        run: |
+          cd termos
+          python -m unittest discover -s tests -v
+
+  lint:
+    name: Lint and Code Quality
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install ruff
+      
+      - name: Run ruff
+        run: ruff check termos/
+
+  security:
+    name: Security Scans
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      
+      - name: Install security tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install bandit[toml] semgrep pip-audit
+          pip install -e .
+      
+      - name: Run Bandit
+        run: bandit -r termos/ -f json -o bandit-report.json || true
+      
+      - name: Display Bandit results
+        run: |
+          if [ -f bandit-report.json ]; then
+            echo "Bandit scan completed"
+            bandit -r termos/ || true
+          fi
+      
+      - name: Run Semgrep
+        run: |
+          semgrep scan --config=auto --json --output=semgrep-report.json termos/ || true
+          echo "Semgrep scan completed"
+          semgrep scan --config=auto termos/ || true
+      
+      - name: Run pip-audit
+        run: pip-audit --desc || true
+      
+      - name: GitLeaks Scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_SUMMARY: true
+      
+      - name: Upload Bandit results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bandit-report
+          path: bandit-report.json
+          if-no-files-found: ignore
+      
+      - name: Upload Semgrep results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: semgrep-report
+          path: semgrep-report.json
+          if-no-files-found: ignore
+
+  install-test:
+    name: Installation Test
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      
+      - name: Test clean install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+          
+      - name: Test entry point
+        run: |
+          termos --help
+          echo "Entry point test passed"
+      
+      - name: Verify package installation
+        run: |
+          python -c "import termos; print('Package import successful')"

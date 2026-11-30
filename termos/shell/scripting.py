@@ -17,10 +17,10 @@ import re
 import shlex
 from typing import TYPE_CHECKING
 
-from core.errors import NotAFileError, NotFoundError, ShellError
-from filesystem.directory import Directory
-from filesystem.file import File
-from permissions.permissions import Permissions
+from termos.core.errors import NotAFileError, NotFoundError, ShellError
+from termos.filesystem.directory import Directory
+from termos.filesystem.file import File
+from termos.permissions.permissions import Permissions
 
 if TYPE_CHECKING:
     from shell.shell import Shell
