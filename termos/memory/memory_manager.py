@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from core.constants import DEFAULT_ALLOCATOR, MB_ADDRESS_UNIT, TOTAL_RAM_MB
-from core.errors import NotFoundError, OutOfMemoryError
-from memory.allocator import Allocator
-from memory.memory_block import MemoryBlock
+from termos.core.constants import DEFAULT_ALLOCATOR, MB_ADDRESS_UNIT, TOTAL_RAM_MB
+from termos.core.errors import NotFoundError, OutOfMemoryError
+from termos.memory.allocator import Allocator
+from termos.memory.memory_block import MemoryBlock
 
 
 class MemoryManager:

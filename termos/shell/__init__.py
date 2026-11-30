@@ -1,5 +1,5 @@
 """TERMOS shell package."""
 
-from shell.shell import Shell
+from termos.shell.shell import Shell
 
 __all__ = ["Shell"]

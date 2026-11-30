@@ -6,10 +6,10 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from kernel.kernel import Kernel
-from shell.completion import Completer
-from shell.parser import parse_stage, split_pipeline
-from shell.shell import Shell
+from termos.kernel.kernel import Kernel
+from termos.shell.completion import Completer
+from termos.shell.parser import parse_stage, split_pipeline
+from termos.shell.shell import Shell
 
 
 class ParserTest(unittest.TestCase):

@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from filesystem.directory import Directory
-from filesystem.file import File
-from processes.process import ProcessState
+from termos.filesystem.directory import Directory
+from termos.filesystem.file import File
+from termos.processes.process import ProcessState
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel

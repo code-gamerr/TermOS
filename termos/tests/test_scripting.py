@@ -6,8 +6,8 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from kernel.kernel import Kernel
-from shell.shell import Shell
+from termos.kernel.kernel import Kernel
+from termos.shell.shell import Shell
 
 
 class ScriptingTest(unittest.TestCase):

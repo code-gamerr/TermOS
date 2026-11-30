@@ -6,8 +6,8 @@ import ast
 import operator
 from typing import TYPE_CHECKING
 
-from core.errors import ProgramError
-from programs.program import Program
+from termos.core.errors import ProgramError
+from termos.programs.program import Program
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel

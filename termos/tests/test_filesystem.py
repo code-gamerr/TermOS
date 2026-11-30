@@ -6,11 +6,11 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from core.errors import AlreadyExistsError, DirectoryNotEmptyError, NotAFileError, NotFoundError
-from filesystem.file import File
-from filesystem.filesystem import FileSystem
-from kernel.kernel import Kernel
-from shell.shell import Shell
+from termos.core.errors import AlreadyExistsError, DirectoryNotEmptyError, NotAFileError, NotFoundError
+from termos.filesystem.file import File
+from termos.filesystem.filesystem import FileSystem
+from termos.kernel.kernel import Kernel
+from termos.shell.shell import Shell
 
 
 class FileSystemTest(unittest.TestCase):

@@ -1,5 +1,5 @@
 """In-memory TERMOS filesystem."""
 
-from filesystem.filesystem import FileSystem
+from termos.filesystem.filesystem import FileSystem
 
 __all__ = ["FileSystem"]

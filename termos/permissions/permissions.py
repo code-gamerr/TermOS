@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from core.errors import PermissionDeniedError
+from termos.core.errors import PermissionDeniedError
 
 if TYPE_CHECKING:
     from filesystem.node import Node

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from core.errors import ShellError
+from termos.core.errors import ShellError
 
 
 @dataclass

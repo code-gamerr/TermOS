@@ -11,9 +11,9 @@ from collections.abc import Callable
 from contextlib import redirect_stdout
 from typing import TYPE_CHECKING
 
-from core import colors
-from core.constants import HOME_PATH
-from core.errors import (
+from termos.core import colors
+from termos.core.constants import HOME_PATH
+from termos.core.errors import (
     AlreadyExistsError,
     AuthenticationError,
     CommandNotFoundError,
@@ -29,15 +29,15 @@ from core.errors import (
     ProgramError,
     ShellError,
 )
-from filesystem.directory import Directory
-from filesystem.node import Node
-from permissions.permissions import Permissions
-from processes.process import ProcessState
-from shell.completion import Completer
-from shell.demo import run_demo
-from shell.manpages import ManPages
-from shell.parser import parse_stage, split_pipeline
-from shell.scripting import ScriptEngine, can_execute_script, is_script_path
+from termos.filesystem.directory import Directory
+from termos.filesystem.node import Node
+from termos.permissions.permissions import Permissions
+from termos.processes.process import ProcessState
+from termos.shell.completion import Completer
+from termos.shell.demo import run_demo
+from termos.shell.manpages import ManPages
+from termos.shell.parser import parse_stage, split_pipeline
+from termos.shell.scripting import ScriptEngine, can_execute_script, is_script_path
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel

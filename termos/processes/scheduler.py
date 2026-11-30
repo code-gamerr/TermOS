@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections import deque
 from typing import TYPE_CHECKING
 
-from processes.process import Process, ProcessState
+from termos.processes.process import Process, ProcessState
 
 if TYPE_CHECKING:
     from processes.process_manager import ProcessManager

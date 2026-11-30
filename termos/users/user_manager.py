@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from core.errors import AlreadyExistsError, AuthenticationError, NotFoundError
-from users.group import Group
-from users.user import User
+from termos.core.errors import AlreadyExistsError, AuthenticationError, NotFoundError
+from termos.users.group import Group
+from termos.users.user import User
 
 
 class UserManager:

@@ -6,10 +6,10 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from kernel.kernel import Kernel
-from processes.process import ProcessState
-from processes.process_manager import ProcessManager
-from shell.shell import Shell
+from termos.kernel.kernel import Kernel
+from termos.processes.process import ProcessState
+from termos.processes.process_manager import ProcessManager
+from termos.shell.shell import Shell
 
 
 class ProcessManagerTest(unittest.TestCase):

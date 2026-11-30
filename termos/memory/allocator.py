@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from memory.memory_block import MemoryBlock
+from termos.memory.memory_block import MemoryBlock
 
 
 class Allocator:

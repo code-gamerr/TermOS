@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from core.errors import NotAFileError, NotFoundError, ProgramError
-from programs.program import Program
+from termos.core.errors import NotAFileError, NotFoundError, ProgramError
+from termos.programs.program import Program
 
 if TYPE_CHECKING:
     from kernel.kernel import Kernel

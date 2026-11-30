@@ -6,11 +6,11 @@ import io
 import unittest
 from contextlib import redirect_stdout
 
-from core.errors import AuthenticationError, PermissionDeniedError
-from kernel.kernel import Kernel
-from permissions.permissions import Permissions
-from shell.shell import Shell
-from users.user_manager import UserManager
+from termos.core.errors import AuthenticationError, PermissionDeniedError
+from termos.kernel.kernel import Kernel
+from termos.permissions.permissions import Permissions
+from termos.shell.shell import Shell
+from termos.users.user_manager import UserManager
 
 
 class UserManagerTest(unittest.TestCase):
